@@ -1,0 +1,7 @@
+# saídas geradas
+audio.wav
+sheet.jpg
+*.mp4
+# fonte baixada do npm
+anton.woff
+.env
